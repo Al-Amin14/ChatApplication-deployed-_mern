@@ -81,7 +81,7 @@ cd ChatApplication-deployed-_mern/backend
 
 ### 2. Environment variables
 
-Create `backend/.env`:
+Copy `backend/.env.example` to `backend/.env` and fill in your values:
 
 ```env
 MONGO_URL_AT=your_mongodb_connection_string
